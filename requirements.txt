@@ -1,0 +1,6 @@
+gradio_client>=2.2.0
+streamlit>=1.35.0
+requests>=2.31.0
+pillow>=10.2.0
+pymupdf>=1.24.0
+ollama>=0.2.0
